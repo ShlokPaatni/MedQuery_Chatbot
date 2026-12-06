@@ -1,0 +1,7 @@
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env
+# Paste your GEMINI_API_KEY into .env, then run:
+python embed_index.py
+streamlit run app.py

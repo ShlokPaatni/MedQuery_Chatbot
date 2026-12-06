@@ -1,0 +1,20 @@
+# Secrets and environment files
+.env
+
+# Auto-generated search index
+index/
+
+# Python virtual environment and cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Evaluation output
+results.csv
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
